@@ -1,9 +1,5 @@
 # NumPy Practice
 
-
-
-
-
 This repository contains my practice notebooks for learning and working with \*\*NumPy\*\*, a fundamental Python library for numerical computing.
 
 
